@@ -3,13 +3,26 @@ I really just want to see how this works
 
 lets test these buttons
 
-# ## ## ### 
-so the h1-h3 are for 1 hash -> 3 hashes
-
+#1 hash on this line
+##2 here
+###this is 3
 link is for URL
 the next one is to grab a photo from a url
-`fwefewfewfew
-fewafewf
-ewfewfwe
-fewfewfewfwehear
+
+`//This is a code section
+while(!coding) {
+    die();
+}
 `
+* unordered list
+* so bullet points
+1. fancy ordered list
+2. not sure how to increment
+Two new lines to follow this
+
+
+> This is a blockquote
+
+
+***
+^Horizontal Rule
