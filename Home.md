@@ -17,7 +17,7 @@ while(!coding) {
 * unordered list
 * so bullet points
 1. fancy ordered list
-2. not sure how to increment
+1.  not sure how to increment
 
 Two new lines to follow this
 
